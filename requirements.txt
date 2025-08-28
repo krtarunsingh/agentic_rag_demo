@@ -1,0 +1,31 @@
+# Core agents & retrieval
+langgraph>=0.2.12
+langchain>=0.2.14
+llama-index>=0.10.60
+
+# Embeddings & vector store
+faiss-cpu>=1.8.0
+transformers>=4.43.3
+sentence-transformers>=3.0.1
+
+# Rerankers (choose one: Cohere or local BGE FlagEmbedding)
+cohere>=5.5.8
+FlagEmbedding>=1.2.10
+
+# Hybrid/Sparse
+rank-bm25>=0.2.2
+
+# Utilities
+python-dotenv>=1.0.1
+pydantic>=2.8.2
+rich>=13.7.1
+orjson>=3.10.6
+numpy>=1.26.4
+scikit-learn>=1.5.1
+
+# Testing
+pytest>=8.2.0
+pytest-mock>=3.12.0
+
+# Optional multi-provider LLM routing (OpenAI/Groq/Azure/OpenRouter via LiteLLM)
+litellm>=1.43.13
